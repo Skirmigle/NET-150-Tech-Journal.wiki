@@ -11,4 +11,4 @@ Additional Requirements:
 
 -How did you connect to a router?:
 
-You added Fast ethernet ports to the empty port sockets, you then connect these ports to either a switch or computer via a copper straight-through or copper cross-over respectively.
+-You added Fast ethernet ports to the empty port sockets, you then connect these ports to either a switch or computer via a copper straight-through or copper cross-over respectively.
